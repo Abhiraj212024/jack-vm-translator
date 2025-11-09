@@ -1,0 +1,4 @@
+(executable
+ (public_name jack-vm-translator)
+ (name main)
+ (libraries jack_vm_translator))
